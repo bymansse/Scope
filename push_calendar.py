@@ -162,3 +162,6 @@ def get_color_id(activity):
 
 if __name__ == "__main__":
     push_sessions()
+
+
+checkup == > 2024-06-01: Added emoji icons to calendar event titles for better visual identification of activities.
